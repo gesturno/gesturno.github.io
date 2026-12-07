@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gesturno.app",
+      "sha256_cert_fingerprints": [
+        "EF:FF:34:B1:B0:29:9D:2D:A9:2B:8C:92:C1:D3:EF:5B:83:57:2D:A4:A5:AC:92:26:4F:62:9D:26:2D:9D:1A:D5"
+      ]
+    }
+  }
+]
